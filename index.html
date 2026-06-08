@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drinkouu | Open Bar para Eventos</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <span class="logo">Drink<span class="accent">ouu</span></span>
+      <nav>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#galeria">Galeria</a>
+        <a href="#depoimentos">Depoimentos</a>
+        <a href="#contato" class="btn-nav">Peça um orçamento</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1>Open Bar que transforma o seu evento em uma experiência inesquecível</h1>
+      <p>Drinks autorais, equipe especializada e estrutura completa para casamentos, festas corporativas e celebrações de todos os tamanhos.</p>
+      <a href="#contato" class="btn-primary">Solicitar orçamento</a>
+    </div>
+  </section>
+
+  <section id="sobre" class="section">
+    <div class="container">
+      <h2>Sobre a Drinkouu</h2>
+      <p class="lead">
+        Somos uma empresa especializada em open bar para eventos, unindo bartenders profissionais,
+        drinks exclusivos e uma estrutura impecável para deixar a sua festa ainda mais especial.
+        Cada detalhe é pensado para encantar você e seus convidados, do primeiro brinde ao último.
+      </p>
+    </div>
+  </section>
+
+  <section id="servicos" class="section section-alt">
+    <div class="container">
+      <h2>Nossos Serviços</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Open Bar Premium</h3>
+          <p>Cardápio completo de drinks clássicos e autorais, com bartenders experientes e bebidas selecionadas.</p>
+        </div>
+        <div class="card">
+          <h3>Estrutura Completa</h3>
+          <p>Bancadas, equipamentos, gelo, copos e toda a montagem necessária para o seu evento.</p>
+        </div>
+        <div class="card">
+          <h3>Cardápios Personalizados</h3>
+          <p>Criamos drinks exclusivos de acordo com o tema e estilo do seu evento.</p>
+        </div>
+        <div class="card">
+          <h3>Eventos de Todos os Tamanhos</h3>
+          <p>Atendemos casamentos, aniversários, eventos corporativos e celebrações privadas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="section">
+    <div class="container">
+      <h2>Galeria</h2>
+      <p class="lead">Alguns momentos de eventos que tivemos o prazer de servir.</p>
+      <div class="gallery">
+        <div class="gallery-item placeholder">Foto do evento 1</div>
+        <div class="gallery-item placeholder">Foto do evento 2</div>
+        <div class="gallery-item placeholder">Foto do evento 3</div>
+        <div class="gallery-item placeholder">Foto do evento 4</div>
+        <div class="gallery-item placeholder">Foto do evento 5</div>
+        <div class="gallery-item placeholder">Foto do evento 6</div>
+      </div>
+      <p class="hint">* Substitua estes espaços pelas fotos reais dos seus eventos.</p>
+    </div>
+  </section>
+
+  <section id="depoimentos" class="section section-alt">
+    <div class="container">
+      <h2>O que dizem sobre nós</h2>
+      <div class="cards">
+        <div class="card testimonial">
+          <p>"O open bar foi o ponto alto da nossa festa de casamento! Atendimento impecável e drinks deliciosos."</p>
+          <span class="author">— Marina &amp; Lucas</span>
+        </div>
+        <div class="card testimonial">
+          <p>"Contratamos para um evento corporativo e foi um sucesso. Equipe pontual e muito profissional."</p>
+          <span class="author">— Equipe Vértice Consultoria</span>
+        </div>
+        <div class="card testimonial">
+          <p>"Drinks incríveis e personalizados para o tema da festa. Recomendo de olhos fechados!"</p>
+          <span class="author">— Camila Souza</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="section">
+    <div class="container">
+      <h2>Solicite seu orçamento</h2>
+      <p class="lead">Conte um pouco sobre o seu evento e entraremos em contato para montar a experiência perfeita.</p>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <input type="text" name="nome" placeholder="Seu nome" required>
+          <input type="email" name="email" placeholder="Seu e-mail" required>
+        </div>
+        <div class="form-row">
+          <input type="tel" name="telefone" placeholder="Telefone / WhatsApp" required>
+          <input type="date" name="data_evento" placeholder="Data do evento">
+        </div>
+        <textarea name="mensagem" rows="5" placeholder="Conte mais sobre o seu evento (tipo, número de convidados, local...)" required></textarea>
+        <button type="submit" class="btn-primary">Enviar solicitação</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Drinkouu — Open Bar para Eventos. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
